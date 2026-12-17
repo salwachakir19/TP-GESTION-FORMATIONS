@@ -1,0 +1,172 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Playwrite+US+Modern:wght@100..400&display=swap');
+
+* {
+    font-family:cursive ;
+}
+
+body {
+    background-color: #fff0f5 ;
+    color: #75445a;
+}
+
+
+.navbar,
+.navbar.bg-primary {
+    background-color: #c45b83 ;
+    box-shadow: 0 3px 10px rgba(150, 60, 100, 0.15);
+}
+
+.navbar-brand,
+.navbar .nav-link {
+    color: white ;
+}
+
+.navbar-toggler {
+    border-color: white ;
+}
+
+.navbar-toggler-icon {
+    filter: brightness(0) invert(1);
+}
+
+
+h1, h2, h3, h4, h5 {
+    color: #a3446b;
+}
+
+
+.btn {
+    border-radius: 12px ;
+    padding: 8px 16px ;
+    transition: 0.3s ease;
+}
+
+.btn-primary,
+.btn-primary:focus {
+    background-color: #d66d96;
+    border-color: #d66d96 ;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #b84d73 ;
+    border-color: #b84d73 ;
+}
+
+
+.btn-info,
+.btn-info:focus {
+    background-color: #e9a0bd ;
+    border-color: #e9a0bd ;
+    color: white ;
+}
+
+.btn-info:hover {
+    background-color: #d77e9f ;
+    border-color: #d77e9f ;
+}
+
+
+.btn-warning,
+.btn-warning:focus {
+    background-color: #f2c1d2;
+    border-color: #f2c1d2;
+    color: #75445a ;
+}
+
+.btn-warning:hover {
+    background-color: #e9a0bd ;
+    border-color: #e9a0bd ;
+}
+
+.btn-danger,
+.btn-danger:focus {
+    background-color: #bd5279 ;
+    border-color: #bd5279 ;
+    color: white ;
+}
+
+.btn-danger:hover {
+    background-color: #963b5e ;
+    border-color: #963b5e ;
+}
+
+
+.btn-auth {
+    background-color: white ;
+    color: #c45b83 ;
+    border: none ;
+    border-radius: 20px ;
+    padding: 8px 18px ;
+}
+
+.form-control,
+.form-select {
+    border: 1px solid #e8b5c9 ;
+    border-radius: 10px ;
+    background-color: #fffafd ;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #d66d96 ;
+    box-shadow: 0 0 0 0.2rem rgba(214, 109, 150, 0.2) ;
+}
+
+
+.table {
+    background-color: #fffafd ;
+    border-color: #f0c8d8 ;
+}
+
+.table thead th {
+    background-color: #c45b83 ;
+    color: white ;
+    border-color: #e8a9c1 ;
+}
+
+.table tbody td {
+    background-color: #fffafd ;
+    color: #75445a ;
+    border-color: #f0c8d8 ;
+}
+
+
+.card {
+    background-color: #fffafd ;
+    border: 1px solid #f3c5d6 ;
+    border-radius: 15px ;
+    box-shadow: 0 4px 12px rgba(150, 60, 100, 0.08);
+}
+
+.card-header {
+    background-color: #f7d6e2 ;
+    color: #75445a ;
+}
+
+
+.alert-success {
+    background-color: #e7f1e5 ;
+    border-color: #c7dfc2 ;
+    color: #456b43 ;
+}
+
+.alert-danger {
+    background-color: #fce4ec ;
+    border-color: #efb5c8 ;
+    color: #963b5e ;
+}
+
+
+.page-link {
+    color: #bd5279 ;
+    border-color: #f0c8d8 ;
+    background-color: white ;
+}
+
+.page-item.active .page-link {
+    background-color: #c45b83 ;
+    border-color: #c45b83 ;
+    color: white ;
+}
